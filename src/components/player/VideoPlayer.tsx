@@ -173,10 +173,9 @@ const VideoPlayer = () => {
           className="flex-1 flex flex-col items-center px-2 md:px-6"
           drag="y"
           dragConstraints={{ top:0, bottom:300 }}
-          onDragEnd={(e,info)=>{
+          onDragEnd={(_,info)=>{
             if(info.offset.y>150) minimize()
-          }}
-        >
+          }} >
 
           {/* VIDEO */}
           <div
